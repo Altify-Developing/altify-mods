@@ -35,11 +35,18 @@ $mods = foreach ($f in $files) {
 $manifest = [ordered]@{ schema = 1; release = $Tag; published = (Get-Date).ToUniversalTime().ToString('o'); mods = @($mods) }
 $json = $manifest | ConvertTo-Json -Depth 5
 [IO.File]::WriteAllText((Join-Path $here 'manifest.json'), $json, (New-Object Text.UTF8Encoding $false))
+$repos = @{ altify_mp = 'altify-mp'; altify_map = 'altify-map'; altify_lua = 'altify-lua'; worldsmith_core = 'wstrainer-expanded' }
+# mods.txt is what Altify MP reads on /join: file, kind, version, sha256, url, repo, split by tabs
+$lines = @("# file`tkind`tversion`tsha256`turl`trepo") + ($mods | ForEach-Object {
+    $r = $repos[$_.id]; if (-not $r) { $r = 'altify-mods' }
+    "$($_.file)`t$($_.kind)`t$($_.version)`t$($_.sha256)`t$($_.url)`thttps://github.com/Altify-Developing/$r"
+})
+[IO.File]::WriteAllText((Join-Path $here 'mods.txt'), (($lines -join "`n") + "`n"), (New-Object Text.UTF8Encoding $false))
 $sums = ($mods | ForEach-Object { "$($_.sha256)  $($_.file)" }) -join "`n"
 [IO.File]::WriteAllText((Join-Path $stage 'SHA-256SUMS.txt'), "$sums`n", (New-Object Text.UTF8Encoding $false))
 
 Push-Location $here
-git add manifest.json
+git add manifest.json mods.txt publish-mods.ps1
 git -c user.name=altify -c user.email=zekelarkin7@gmail.com commit -q -m "Mods release $Tag"
 git push -q origin main
 $notes = "The Altify mod DLLs as of $Tag. Hashes are in SHA-256SUMS.txt and manifest.json.`n`n" + (($mods | ForEach-Object { "- $($_.file) $($_.version) $($_.source)" }) -join "`n")

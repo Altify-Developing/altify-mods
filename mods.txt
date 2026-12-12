@@ -1,0 +1,5 @@
+# file	kind	version	sha256	url	repo
+altify_lua.dll	plugin	live-fix	e6804da0e177d9c0a3f8f3f9ea5ce8ef3ef403c55620976bad6631be07185294	https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11b/altify_lua.dll	https://github.com/Altify-Developing/altify-lua
+altify_map.dll	plugin	map-live	37c3beed7b91acb6c511f88f3c1178d9015d025f3e35b6dd56d0650f7448edfb	https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11b/altify_map.dll	https://github.com/Altify-Developing/altify-map
+altify_mp.dll	plugin	0.2.1	f9f8fb6b972b5e87b69b37240ed39e6fbcacfbddb567e9d606a95030cd9a2bfb	https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11b/altify_mp.dll	https://github.com/Altify-Developing/altify-mp
+worldsmith_core.dll	core	6536c47	1bb86c892719797184805d66fdd074563980a1f948b6a0c03fa4e1eef4ba4cc1	https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11b/worldsmith_core.dll	https://github.com/Altify-Developing/wstrainer-expanded
