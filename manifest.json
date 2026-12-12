@@ -1,0 +1,47 @@
+{
+    "schema":  1,
+    "release":  "mods-2026.12.11",
+    "published":  "2026-12-12T03:18:34.1317317Z",
+    "mods":  [
+                 {
+                     "id":  "altify_lua",
+                     "file":  "altify_lua.dll",
+                     "kind":  "plugin",
+                     "version":  "live-fix",
+                     "source":  "altify-lua main",
+                     "size":  1180672,
+                     "sha256":  "e6804da0e177d9c0a3f8f3f9ea5ce8ef3ef403c55620976bad6631be07185294",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11/altify_lua.dll"
+                 },
+                 {
+                     "id":  "altify_map",
+                     "file":  "altify_map.dll",
+                     "kind":  "plugin",
+                     "version":  "map-live",
+                     "source":  "altify-map main",
+                     "size":  932864,
+                     "sha256":  "37c3beed7b91acb6c511f88f3c1178d9015d025f3e35b6dd56d0650f7448edfb",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11/altify_map.dll"
+                 },
+                 {
+                     "id":  "altify_mp",
+                     "file":  "altify_mp.dll",
+                     "kind":  "plugin",
+                     "version":  "0.2.0 (protocol 6)",
+                     "source":  "altify-mp 5a6d3f6",
+                     "size":  14615040,
+                     "sha256":  "b40835295bf88ce9b9929a82314add39eaf6f3866629610f238d71c688a30cf3",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11/altify_mp.dll"
+                 },
+                 {
+                     "id":  "worldsmith_core",
+                     "file":  "worldsmith_core.dll",
+                     "kind":  "core",
+                     "version":  "6536c47",
+                     "source":  "wstrainer-expanded 6536c47",
+                     "size":  9737216,
+                     "sha256":  "1bb86c892719797184805d66fdd074563980a1f948b6a0c03fa4e1eef4ba4cc1",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.11/worldsmith_core.dll"
+                 }
+             ]
+}
