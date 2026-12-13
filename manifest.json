@@ -1,7 +1,7 @@
 {
     "schema":  1,
-    "release":  "mods-2026.12.13",
-    "published":  "2026-12-13T01:37:17.0646010Z",
+    "release":  "mods-2026.12.13b",
+    "published":  "2026-12-13T02:29:01.7494811Z",
     "mods":  [
                  {
                      "id":  "altify_lua",
@@ -11,7 +11,7 @@
                      "source":  "altify-lua main",
                      "size":  1180672,
                      "sha256":  "e6804da0e177d9c0a3f8f3f9ea5ce8ef3ef403c55620976bad6631be07185294",
-                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13/altify_lua.dll"
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13b/altify_lua.dll"
                  },
                  {
                      "id":  "altify_map",
@@ -21,27 +21,27 @@
                      "source":  "altify-map main",
                      "size":  932864,
                      "sha256":  "37c3beed7b91acb6c511f88f3c1178d9015d025f3e35b6dd56d0650f7448edfb",
-                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13/altify_map.dll"
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13b/altify_map.dll"
                  },
                  {
                      "id":  "altify_mp",
                      "file":  "altify_mp.dll",
                      "kind":  "plugin",
-                     "version":  "0.2.4 (protocol 7)",
-                     "source":  "altify-mp 0.2.4",
+                     "version":  "0.2.5 (protocol 7)",
+                     "source":  "altify-mp 0.2.5",
                      "size":  14955008,
-                     "sha256":  "a56a61ea05a4ca0ac474757d0b66206955c27356fb2fc2c9c117cdab8237e393",
-                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13/altify_mp.dll"
+                     "sha256":  "dd1deea56b7cb9b5bdc11780b7df8250d8415cdffe763fd513ca6aa700f858b2",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13b/altify_mp.dll"
                  },
                  {
                      "id":  "worldsmith_core",
                      "file":  "worldsmith_core.dll",
                      "kind":  "core",
-                     "version":  "f22b1f7",
-                     "source":  "wstrainer-expanded plugcar f22b1f7",
-                     "size":  9742848,
-                     "sha256":  "04b8aa03602d43dce9df62f93ad37a68eee3cedd5d9cd594d9e381649bca8699",
-                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13/worldsmith_core.dll"
+                     "version":  "84b1c65 freeze fix",
+                     "source":  "wstrainer-expanded freezefix 84b1c65",
+                     "size":  9751040,
+                     "sha256":  "e4fc49e26faa0869b3c339d37aac789914f9e296243d6d005f5f8919bdea6339",
+                     "url":  "https://github.com/Altify-Developing/altify-mods/releases/download/mods-2026.12.13b/worldsmith_core.dll"
                  }
              ]
 }
